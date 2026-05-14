@@ -1,5 +1,7 @@
 while True:
     print("Kalkulačka")
+    print("Dostupný výběr operací: +, -, *, /")
+    print("__________________________________")
 
     a = float(input("První číslo: "))
     b = float(input("Druhé číslo: "))
