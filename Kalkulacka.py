@@ -7,3 +7,5 @@ operace = input("Zadejte operaci (+, -, *, /): ")
 
 if operace == "+":
     print("Výsledek sčítání:", a + b)
+elif operace == "-":
+    print("Výsledek odčítání:", a - b)
