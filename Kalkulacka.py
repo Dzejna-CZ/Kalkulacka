@@ -11,3 +11,10 @@ elif operace == "-":
     print("Výsledek odčítání:", a - b)
 elif operace == "*":
     print("Výsledek násobení:", a * b)
+elif operace == "/":
+    if b != 0:
+        print("Výsledek dělení:", a / b)
+    else:
+        print("Nulou nelze dělit")
+else:
+    print("Neexistující operace")
