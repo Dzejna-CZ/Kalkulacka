@@ -9,3 +9,5 @@ if operace == "+":
     print("Výsledek sčítání:", a + b)
 elif operace == "-":
     print("Výsledek odčítání:", a - b)
+elif operace == "*":
+    print("Výsledek násobení:", a * b)
